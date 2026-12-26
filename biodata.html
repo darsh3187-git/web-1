@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-Data</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <nav class="no-print">
+    <a href="index.html">Enter Details</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html" class="active">Bio-Data</a>
+    <button id="themeToggle" type="button">Dark Mode</button>
+  </nav>
+
+  <main class="container" id="biodataContent">
+    <div id="emptyNotice" class="empty-notice" style="display:none;">
+      No details saved yet. <a href="index.html">Click here to enter your details first.</a>
+    </div>
+
+    <div id="biodataSheet">
+      <h1 class="center-title">BIO-DATA</h1>
+      <table class="bio-table">
+        <tr><th>Full Name</th><td id="b_name"></td></tr>
+        <tr><th>Date of Birth</th><td id="b_dob"></td></tr>
+        <tr><th>Gender</th><td id="b_gender"></td></tr>
+        <tr><th>Father's Name</th><td id="b_father"></td></tr>
+        <tr><th>Nationality</th><td id="b_nationality"></td></tr>
+        <tr><th>Languages Known</th><td id="b_languages"></td></tr>
+        <tr><th>Email</th><td id="b_email"></td></tr>
+        <tr><th>Phone</th><td id="b_phone"></td></tr>
+        <tr><th>Hobbies</th><td id="b_hobbies"></td></tr>
+        <tr><th>Education</th><td id="b_education"></td></tr>
+        <tr><th>Permanent Address</th><td id="b_address"></td></tr>
+      </table>
+
+      <div class="declaration">
+        <p><strong>Declaration:</strong> I hereby declare that the information furnished above is true to the best of my knowledge.</p>
+        <div class="sign-row">
+          <span><strong>Place:</strong> <span id="b_location"></span></span>
+          <span><strong>Signature:</strong> ___________________</span>
+        </div>
+      </div>
+
+      <div class="btn-group no-print">
+        <button onclick="window.print()" class="btn">Print Bio-Data</button>
+        <a href="index.html" class="btn btn-outline">Edit Details</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

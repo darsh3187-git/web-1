@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enter Details - Resume & Bio-Data</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="active">Enter Details</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-Data</a>
+    <button id="themeToggle" type="button">Dark Mode</button>
+  </nav>
+
+  <main class="container">
+    <div class="header-row">
+      <h1>Enter Your Details</h1>
+     
+    </div>
+
+    <form id="detailsForm">
+      <h3>Basic Information</h3>
+      <div class="grid">
+        <div>
+          <label>Full Name</label>
+          <input type="text" id="fullName" required >
+        </div>
+        <div>
+          <label>Email</label>
+          <input type="email" id="email" required placeholder="e.g., name@example.com">
+        </div>
+        <div>
+          <label>Phone</label>
+          <input type="tel" id="phone" required placeholder="e.g., +91 9800000000">
+        </div>
+        <div>
+          <label>City / Location</label>
+          <input type="text" id="location" required placeholder="e.g., Bengaluru, Karnataka">
+        </div>
+      </div>
+
+      <h3>Resume Details</h3>
+      <label>Career Objective</label>
+      <textarea id="objective" rows="2" required placeholder="Brief summary of your goals..."></textarea>
+
+      <label>Education </label>
+      <textarea id="education" rows="3" required  placeholder="enter details about your education ..." "></textarea>
+
+      <label>Technical Skills </label>
+      <input type="text" id="skills" required placeholder="HTML, CSS, JavaScript, jQuery, Python, React">
+
+      <label>Projects </label>
+      <textarea id="projects" rows="3" required  placeholder="Brief about your Projects in one line ....." ></textarea>
+
+      <h3>Bio-Data Details</h3>
+      <div class="grid">
+        <div>
+          <label>Date of Birth</label>
+          <input type="date" id="dob" required>
+        </div>
+        <div>
+          <label>Gender</label>
+          <select id="gender" required>
+            <option value="">-- Select --</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div>
+          <label>Father's Name</label>
+          <input type="text" id="fatherName" required>
+        </div>
+        <div>
+          <label>Nationality</label>
+          <input type="text" id="nationality" value="Indian" required>
+        </div>
+        <div>
+          <label>Languages Known</label>
+          <input type="text" id="languages" required placeholder="English, Kannada, Hindi">
+        </div>
+        <div>
+          <label>Hobbies</label>
+          <input type="text" id="hobbies" required placeholder="Coding, Cricket, Music">
+        </div>
+      </div>
+
+      <label>Permanent Address</label>
+      <textarea id="address" rows="2" required placeholder="Full residential address"></textarea>
+
+      <div id="saveStatus" class="status-msg"></div>
+
+      <div class="btn-group">
+        <button type="submit" class="btn">Save Details</button>
+        <a href="resume.html" class="btn btn-outline">View Resume</a>
+        <a href="biodata.html" class="btn btn-outline">View Bio-Data</a>
+      </div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

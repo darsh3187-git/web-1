@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <nav class="no-print">
+    <a href="index.html">Enter Details</a>
+    <a href="resume.html" class="active">Resume</a>
+    <a href="biodata.html">Bio-Data</a>
+    <button id="themeToggle" type="button">Dark Mode</button>
+  </nav>
+
+  <main class="container" id="resumeContent">
+    <div id="emptyNotice" class="empty-notice" style="display:none;">
+      No details saved yet. <a href="index.html">Click here to enter your details first.</a>
+    </div>
+
+    <div id="resumeSheet">
+      <div class="doc-header">
+        <h1 id="r_name"></h1>
+        <p id="r_contact"></p>
+      </div>
+      <hr>
+
+      <h2>Career Objective</h2>
+      <p id="r_objective"></p>
+
+      <h2>Education</h2>
+      <ul id="r_education"></ul>
+
+      <h2>Technical Skills</h2>
+      <div id="r_skills" class="skill-tags"></div>
+
+      <h2>Projects</h2>
+      <ul id="r_projects"></ul>
+
+      <div class="btn-group no-print">
+        <button onclick="window.print()" class="btn">Print Resume</button>
+        <a href="index.html" class="btn btn-outline">Edit Details</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
